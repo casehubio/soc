@@ -269,6 +269,11 @@
       <artifactId>casehub-ras</artifactId>
       <version>${casehub.version}</version>
     </dependency>
+    <dependency>
+      <groupId>io.casehub</groupId>
+      <artifactId>casehub-engine-ras-adapter</artifactId>
+      <version>${casehub.version}</version>
+    </dependency>
 
     <!-- In-memory SituationStore — dev/test (displaces NoOp via @Alternative @Priority(100)) -->
     <dependency>
