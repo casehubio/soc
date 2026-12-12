@@ -64,17 +64,32 @@ check for an active issue. If none, run issue-workflow Phase 1 first.
 
 ---
 
+## Documentation Index
+
+| Topic | Document | Section |
+|-------|----------|---------|
+| Internal architecture (layering, source layout) | `docs/guides/contributor-guide.md` | §Internal Architecture |
+| Worker registration & factory patterns | `docs/guides/contributor-guide.md` | §Key Implementation Patterns |
+| Case context key vocabulary | `docs/guides/contributor-guide.md` | §Case Context Key Vocabulary |
+| Case definition YAML details | `docs/guides/contributor-guide.md` | §Case Definition YAML Details |
+| RAS situation configuration | `docs/guides/contributor-guide.md` | §RAS Situation Configuration |
+| Test coverage | `docs/guides/contributor-guide.md` | §Test Coverage |
+| Alert ingestion pipeline | `docs/guides/consumer-guide.md` | §Alert Ingestion Pipeline |
+| Investigation pipeline | `docs/guides/consumer-guide.md` | §Investigation Pipeline |
+| Risk classification & containment gates | `docs/guides/consumer-guide.md` | §Risk Classification and Containment Gates |
+| REST endpoints & SSE push | `docs/guides/consumer-guide.md` | §Web Application |
+| Domain model (enums, records, workers) | `docs/guides/consumer-guide.md` | §Domain Model |
+| Domain background (ATT&CK, compliance) | `docs/DOMAIN.md` | — |
+
+---
+
 ## Build & Test
 
 ```bash
 mvn --batch-mode install                    # full build
 mvn --batch-mode install -DskipTests        # skip tests
-mvn --batch-mode -Pdownload-attck generate-resources -pl app
+mvn --batch-mode -Pdownload-attck generate-resources -pl app  # download ATT&CK STIX bundle (~53MB)
 ```
-
-**ATT&CK STIX bundle (~53MB):**
-
-**Versions:** Quarkus `3.39.3`, casehub `0.4-SNAPSHOT`. Bump together across all repos.
 
 **GitHub Packages:** `server-id: github` at `https://maven.pkg.github.com/casehubio/*`
 
@@ -94,7 +109,17 @@ trust, or audit records, it belongs in the foundation.
 **Domain background:** `docs/DOMAIN.md` — SOC architecture, MITRE ATT&CK, incident
 response lifecycle, compliance frameworks. Read before designing.
 
+
 ---
+
+## Critical Gotchas
+
+These cause silent failures — read before making changes in the relevant area.
+
+- **Worker `@Priority` required.** `ComposableAgentRoutingStrategy` selects workers by priority — missing `@Priority` means unpredictable selection.
+- **RAS ganglia activate by classpath presence.** No CDI config needed, but no error if the ganglion JAR is missing — alerts silently unprocessed.
+- **Case context keys must match YAML bindings exactly.** A typo in a context key means the binding condition never fires — no error, investigation stalls.
+- **`testing/` is test scope only.** Compile scope silently adds mock ganglia and stub workers to production.
 
 ---
 

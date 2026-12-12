@@ -1,33 +1,66 @@
 name: casehub-soc
-stack: Java 21 (on Java 26 JVM), Quarkus 3.39.3
+repo_key: soc
 github: casehubio/soc
 work_tracking: true
+stack: Java 21 (on Java 26 JVM), Quarkus 3.39.3
+project_type: java
+documentation_index:
+- topic: Internal architecture (layering, source layout)
+  document: docs/guides/contributor-guide.md
+  section: §Internal Architecture
+- topic: Worker registration & factory patterns
+  document: docs/guides/contributor-guide.md
+  section: §Key Implementation Patterns
+- topic: Case context key vocabulary
+  document: docs/guides/contributor-guide.md
+  section: §Case Context Key Vocabulary
+- topic: Case definition YAML details
+  document: docs/guides/contributor-guide.md
+  section: §Case Definition YAML Details
+- topic: RAS situation configuration
+  document: docs/guides/contributor-guide.md
+  section: §RAS Situation Configuration
+- topic: Test coverage
+  document: docs/guides/contributor-guide.md
+  section: §Test Coverage
+- topic: Alert ingestion pipeline
+  document: docs/guides/consumer-guide.md
+  section: §Alert Ingestion Pipeline
+- topic: Investigation pipeline
+  document: docs/guides/consumer-guide.md
+  section: §Investigation Pipeline
+- topic: Risk classification & containment gates
+  document: docs/guides/consumer-guide.md
+  section: §Risk Classification and Containment Gates
+- topic: REST endpoints & SSE push
+  document: docs/guides/consumer-guide.md
+  section: §Web Application
+- topic: Domain model (enums, records, workers)
+  document: docs/guides/consumer-guide.md
+  section: §Domain Model
+- topic: Domain background (ATT&CK, compliance)
+  document: docs/DOMAIN.md
+  section: "—"
 build:
   commands:
-  - 'mvn --batch-mode install                    # full build'
-  - 'mvn --batch-mode install -DskipTests        # skip tests'
-  - mvn --batch-mode -Pdownload-attck generate-resources -pl app
+  - "mvn --batch-mode install                    # full build"
+  - "mvn --batch-mode install -DskipTests        # skip tests"
+  - "mvn --batch-mode -Pdownload-attck generate-resources -pl app  # download ATT&CK STIX bundle (~53MB)"
   notes:
-  - '**ATT&CK STIX bundle (~53MB):**'
-  - '**Versions:** Quarkus `3.39.3`, casehub `0.4-SNAPSHOT`. Bump together across all repos.'
-  - '**GitHub Packages:** `server-id: github` at `https://maven.pkg.github.com/casehubio/*`'
-  - '**Use `mvn` not `./mvnw`** — wrapper not configured.'
+  - "**GitHub Packages:** `server-id: github` at `https://maven.pkg.github.com/casehubio/*`"
+  - "**Use `mvn` not `./mvnw`** — wrapper not configured."
 repo_sections:
 - title: Application Layer Rule
-  content: 'This is an application, not a framework. If the capability requires knowledge of
-
+  content: |
+    This is an application, not a framework. If the capability requires knowledge of
     cybersecurity, threat intelligence, incident response, or compliance frameworks
-
     (SOC2, DORA, NIS2), it belongs here. If it is purely about cases, commitments,
-
     trust, or audit records, it belongs in the foundation.
 
-
     **Domain background:** `docs/DOMAIN.md` — SOC architecture, MITRE ATT&CK, incident
-
     response lifecycle, compliance frameworks. Read before designing.
-
-
-    ---'
-repo_key: soc
-project_type: java
+critical_gotchas:
+- "**Worker `@Priority` required.** `ComposableAgentRoutingStrategy` selects workers by priority — missing `@Priority` means unpredictable selection."
+- "**RAS ganglia activate by classpath presence.** No CDI config needed, but no error if the ganglion JAR is missing — alerts silently unprocessed."
+- "**Case context keys must match YAML bindings exactly.** A typo in a context key means the binding condition never fires — no error, investigation stalls."
+- "**`testing/` is test scope only.** Compile scope silently adds mock ganglia and stub workers to production."
