@@ -4,7 +4,7 @@
 
 **GitHub:** [casehubio/soc](https://github.com/casehubio/soc)
 **Tier:** Application
-**Version:** 0.2-SNAPSHOT
+**Version:** 0.4-SNAPSHOT
 
 ---
 
@@ -28,7 +28,7 @@ This is an **application layer**, not a framework. The foundation provides coord
 <dependency>
   <groupId>io.casehub</groupId>
   <artifactId>casehub-soc-api</artifactId>
-  <version>0.2-SNAPSHOT</version>
+  <version>0.4-SNAPSHOT</version>
 </dependency>
 ```
 
