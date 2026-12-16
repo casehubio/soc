@@ -2,12 +2,12 @@ package io.casehub.soc.app;
 
 import io.casehub.eidos.api.CapabilityHealth;
 import io.casehub.engine.common.spi.EventLogRepository;
-import io.casehub.engine.common.spi.PlanItemStore;
+import io.casehub.engine.common.spi.PlanModelStore;
 import io.casehub.engine.common.spi.recovery.CaseContextRecoveryStrategy;
 import io.casehub.engine.persistence.memory.InMemoryCaseInstanceRepository;
 import io.casehub.engine.persistence.memory.InMemoryCaseMetaModelRepository;
 import io.casehub.engine.persistence.memory.InMemoryEventLogRepository;
-import io.casehub.engine.persistence.memory.InMemoryPlanItemStore;
+import io.casehub.engine.persistence.memory.InMemoryPlanModelStore;
 import io.casehub.engine.persistence.memory.InMemorySubCaseGroupRepository;
 import io.casehub.neocortex.rag.CaseContextRetriever;
 import io.casehub.neocortex.rag.CaseRetriever;
@@ -32,8 +32,8 @@ public class SocBeanOverrides {
     @Alternative
     @Priority(100)
     @ApplicationScoped
-    InMemoryPlanItemStore planItemStore() {
-        return new InMemoryPlanItemStore();
+    InMemoryPlanModelStore planModelStore() {
+        return new InMemoryPlanModelStore();
     }
 
     @Produces
