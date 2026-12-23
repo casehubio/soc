@@ -1,6 +1,6 @@
 package io.casehub.soc.engine;
 
-import io.casehub.platform.agent.AgentProvider;
+import dev.langchain4j.model.chat.ChatModel;
 import io.casehub.soc.engine.spi.ContainmentExecutor;
 import io.casehub.soc.engine.spi.ContainmentResult;
 import io.casehub.soc.worker.LlmAttckMappingWorker;
@@ -23,7 +23,7 @@ import java.util.List;
 
 public final class SocInvestigationCaseDescriptor {
 
-    private final AgentProvider agentProvider;
+    private final ChatModel chatModel;
     private final io.casehub.soc.engine.cbr.SocCbrRetrieveService cbrRetrieveService;
     private final ContainmentExecutor containmentExecutor;
     private final AttckEnrichmentService attckEnrichmentService;
@@ -33,12 +33,12 @@ public final class SocInvestigationCaseDescriptor {
         this(null, null, null, null, null);
     }
 
-    SocInvestigationCaseDescriptor(AgentProvider agentProvider,
+    SocInvestigationCaseDescriptor(ChatModel chatModel,
                                    io.casehub.soc.engine.cbr.SocCbrRetrieveService cbrRetrieveService,
                                    ContainmentExecutor containmentExecutor,
                                    AttckEnrichmentService attckEnrichmentService,
                                    SocRagRetrieveService ragRetrieveService) {
-        this.agentProvider = agentProvider;
+        this.chatModel = chatModel;
         this.cbrRetrieveService = cbrRetrieveService;
         this.containmentExecutor = containmentExecutor;
         this.attckEnrichmentService = attckEnrichmentService;
@@ -52,12 +52,12 @@ public final class SocInvestigationCaseDescriptor {
         return List.of(
                 RuleCbrRetrievalWorker.create(cbrRetrieveService),
                 RuleIocEnrichmentWorker.create(),
-                LlmIocEnrichmentWorker.create(agentProvider),
+                LlmIocEnrichmentWorker.create(chatModel),
                 RuleAttckMappingWorker.create(attckEnrichmentService),
-                LlmAttckMappingWorker.create(agentProvider),
+                LlmAttckMappingWorker.create(chatModel),
                 RuleRagRetrievalWorker.create(ragRetrieveService),
                 RuleContainmentRecommendationWorker.create(),
-                LlmContainmentRecommendationWorker.create(agentProvider),
+                LlmContainmentRecommendationWorker.create(chatModel),
                 RuleContainmentExecutionWorker.create(executor),
                 RuleRecoveryVerificationWorker.create(),
                 SocRecoveryVerificationResultWorker.create());
