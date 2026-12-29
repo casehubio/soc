@@ -247,7 +247,7 @@
     <!-- Notification REST + SSE — notification inbox, preferences, subscriptions -->
     <dependency>
       <groupId>io.casehub</groupId>
-      <artifactId>casehub-platform-notifications</artifactId>
+      <artifactId>casehub-qhorus-notifications</artifactId>
       <version>${casehub.version}</version>
     </dependency>
 
