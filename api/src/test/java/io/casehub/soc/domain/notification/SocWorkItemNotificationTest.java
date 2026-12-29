@@ -1,6 +1,6 @@
 package io.casehub.soc.domain.notification;
 
-import io.casehub.qhorus.api.subscription.SubscribableEvent;
+import io.casehub.platform.api.subscription.SubscribableEvent;
 import io.casehub.soc.domain.SocNotificationEvents;
 import org.junit.jupiter.api.Test;
 
