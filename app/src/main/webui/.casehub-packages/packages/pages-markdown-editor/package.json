@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-markdown-editor",
   "version": "0.1.0",
-  "description": "Milkdown-based rich markdown editor \u2014 Lit Web Component",
+  "description": "Milkdown-based rich markdown editor — Lit Web Component",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -24,10 +24,12 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-editor-core": "0.1.0",
     "@milkdown/kit": "^7.6.0",
     "lit": "^3.3.3"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "jsdom": "^26.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",

@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-code-editor",
   "version": "0.1.0",
-  "description": "CaseHub Pages code editor \u2014 Lit Web Component wrapping CodeMirror 6 with syntax highlighting",
+  "description": "CaseHub Pages code editor — Lit Web Component wrapping CodeMirror 6 with syntax highlighting",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -24,6 +24,8 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-editor-core": "0.1.0",
+    "@casehubio/pages-lsp": "0.1.0",
     "@codemirror/autocomplete": "^6.18.0",
     "@codemirror/commands": "^6.8.0",
     "@codemirror/lang-json": "^6.0.0",
@@ -37,6 +39,7 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "jsdom": "^26.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",

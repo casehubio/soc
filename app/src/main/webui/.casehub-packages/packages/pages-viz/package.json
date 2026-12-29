@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-viz",
   "version": "0.2.3",
-  "description": "CaseHub Pages Viz \u2014 Web Component visualization wrappers",
+  "description": "CaseHub Pages Viz — Web Component visualization wrappers",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -21,6 +21,10 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-component": "0.2.3",
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/pages-property-palette": "0.1.0",
+    "@casehubio/pages-ui-components": "0.2.3",
     "@drdreo/heatmap": "^1.4.1",
     "echarts": "^5.6.0",
     "lit": "^3.3.3"

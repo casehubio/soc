@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-conversation-viewer",
   "version": "0.1.0",
-  "description": "Conversation protocol viewer \u2014 convergence, epistemic status, common ground",
+  "description": "Conversation protocol viewer — convergence, epistemic status, common ground",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,11 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-commitment-viz": "0.1.0",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-component": "*",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-ui-components": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {

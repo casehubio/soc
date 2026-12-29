@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-cluster-panel",
   "version": "0.1.0",
-  "description": "Cluster management panel \u2014 list, register, test connectivity, deregister",
+  "description": "Cluster management panel — list, register, test connectivity, deregister",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
     "lit": "^3.2.1"
   },
   "devDependencies": {

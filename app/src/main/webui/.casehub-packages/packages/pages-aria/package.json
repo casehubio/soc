@@ -46,6 +46,10 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/pages-editor-core": "0.1.0",
+    "@casehubio/pages-primitives": "0.2.3",
+    "@casehubio/yaml-core": "0.2.0",
     "lit": "^3.3.3",
     "yaml": "^2.9.0"
   },

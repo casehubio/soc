@@ -32,6 +32,12 @@
   },
   "license": "Apache-2.0",
   "dependencies": {
+    "@casehubio/graph-core": "*",
+    "@casehubio/graph-renderer": "*",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-component": "*",
+    "@casehubio/pages-diagram-core": "*",
+    "@casehubio/pages-lsp": "*",
     "lit": "^3.3.3",
     "yaml": "^2.7.0"
   },

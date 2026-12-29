@@ -16,6 +16,11 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-session-detail": "0.2.0",
+    "@casehubio/mosaic-session-list": "0.2.0",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-ui-components": "*",
     "lit": "^3.1.0"
   },
   "devDependencies": {

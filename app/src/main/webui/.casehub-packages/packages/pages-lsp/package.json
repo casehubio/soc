@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-lsp",
   "version": "0.1.0",
-  "description": "CaseHub LSP server \u2014 schema-driven completion, diagnostics, and hover for CaseHub Playbook YAML formats",
+  "description": "CaseHub LSP server — schema-driven completion, diagnostics, and hover for CaseHub Playbook YAML formats",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -30,12 +30,15 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-schema": "0.1.0",
+    "@casehubio/yaml-core": "0.2.0",
     "vscode-languageserver": "^10.0.0",
     "vscode-languageserver-textdocument": "^1.0.12",
     "yaml": "^2.7.1",
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "esbuild": "^0.28.1",
     "rimraf": "^6.0.1",
     "typescript": "~5.8.0",

@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-ui",
   "version": "0.2.3",
-  "description": "CaseHub Pages UI \u2014 component model, layout primitives, DSL, YAML parser",
+  "description": "CaseHub Pages UI — component model, layout primitives, DSL, YAML parser",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -20,6 +20,10 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-component": "0.2.3",
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/pages-schema": "0.1.0",
+    "@casehubio/yaml-core": "0.2.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {

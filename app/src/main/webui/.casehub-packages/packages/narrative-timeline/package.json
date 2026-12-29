@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-narrative-timeline",
   "version": "0.1.0",
-  "description": "Decision narrative timeline \u2014 type-specific signal cards with trust pills, CBR badges, and deliberation indicators",
+  "description": "Decision narrative timeline — type-specific signal cards with trust pills, CBR badges, and deliberation indicators",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,10 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-component": "*",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {

@@ -28,6 +28,7 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-iframe-api": "0.2.3",
     "heatmap.js": "^2.0.5",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
@@ -37,6 +38,9 @@
     "@babel/core": "^7.28.6",
     "@babel/preset-env": "^7.28.6",
     "@babel/preset-react": "^7.28.5",
+    "@casehubio/pages-iframe-dev": "0.0.0",
+    "@casehubio/pages-tsconfig": "0.0.0",
+    "@casehubio/pages-webpack-base": "0.0.0",
     "@testing-library/jest-dom": "^6.4.2",
     "@types/heatmap.js": "^2.0.36",
     "@types/jest": "^29.5.12",

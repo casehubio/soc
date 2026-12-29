@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-dimension-dashboard",
   "version": "0.1.0",
-  "description": "Multi-dimension status dashboard \u2014 status indicators, severity badges, compact layout",
+  "description": "Multi-dimension status dashboard — status indicators, severity badges, compact layout",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
     "lit": "^3.2.1"
   },
   "devDependencies": {

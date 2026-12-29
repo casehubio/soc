@@ -25,6 +25,11 @@
     "vitest": "^3.0.0"
   },
   "dependencies": {
+    "@casehubio/graph-core": "*",
+    "@casehubio/graph-renderer": "*",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-graph-stencil-swf": "0.1.0",
+    "@casehubio/pages-diagram-core": "*",
     "lit": "^3.3.3"
   },
   "license": "Apache-2.0",

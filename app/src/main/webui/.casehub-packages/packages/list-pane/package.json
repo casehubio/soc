@@ -11,6 +11,9 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-table": "*",
     "lit": "^3.0.0"
   },
   "devDependencies": {

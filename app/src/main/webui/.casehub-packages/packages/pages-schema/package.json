@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-schema",
   "version": "0.1.0",
-  "description": "CaseHub Pages YAML schema \u2014 Zod schemas for component types, document structure, and validation",
+  "description": "CaseHub Pages YAML schema — Zod schemas for component types, document structure, and validation",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -21,9 +21,13 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/yaml-core": "0.2.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@casehubio/pages-component": "0.2.3",
+    "@casehubio/pages-tsconfig": "0.0.0",
     "rimraf": "^6.1.0",
     "ts-morph": "^24.0.0",
     "tsx": "^4.19.0",

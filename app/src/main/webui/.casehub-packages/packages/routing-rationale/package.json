@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-routing-rationale",
   "version": "0.2.2",
-  "description": "Trust-weighted routing decision explanation \u2014 score vs threshold, alternatives, phases",
+  "description": "Trust-weighted routing decision explanation — score vs threshold, alternatives, phases",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,11 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-component": "*",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-table": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {

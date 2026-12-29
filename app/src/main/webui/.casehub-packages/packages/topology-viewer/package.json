@@ -1,10 +1,10 @@
 {
-  "name": "@casehubio/topology-viewer",
+  "name": "@casehubio/mosaic-topology-viewer",
   "version": "0.1.0",
-  "description": "CaseHub topology viewer \u2014 device node visualization with drift status badges",
+  "description": "Service dependency DAG — topology graph with status badges and SSE live updates",
   "repository": {
     "type": "git",
-    "url": "https://github.com/casehubio/casehub-pages.git"
+    "url": "https://github.com/casehubio/casehub-mosaic.git"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
@@ -12,16 +12,18 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "sideEffects": true,
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest",
-    "clean": "rimraf dist .typecheck"
+    "clean": "rimraf dist"
   },
   "dependencies": {
-    "lit": "^3.3.3"
+    "@casehubio/graph-core": "*",
+    "@casehubio/graph-renderer": "*",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-data": "*",
+    "lit": "^3.2.1"
   },
   "devDependencies": {
     "rimraf": "^6.1.0",

@@ -1430,14 +1430,14 @@ export const agentProfilePanelPropsSchema = z.object({
   profile: z.union([z.null(), z.object({
       profession: z.string().optional(),
       role: z.string().optional(),
-      mbti: z.string().optional(),
-      enneagram: z.string().optional(),
-      disc: z.string().optional(),
+      mbti: z.enum(["intj", "intp", "entj", "entp", "infj", "infp", "enfj", "enfp", "istj", "istp", "estj", "estp", "isfj", "isfp", "esfj", "esfp"]).optional(),
+      enneagram: z.enum(["type-1", "type-2", "type-3", "type-4", "type-5", "type-6", "type-7", "type-8", "type-9"]).optional(),
+      disc: z.enum(["dominance", "influence", "steadiness", "conscientiousness-disc"]).optional(),
       belbin: z.object({
-        primary: z.string(),
-        secondaries: z.array(z.string()),
+        primary: z.enum(["plant", "resource-investigator", "co-ordinator", "shaper", "monitor-evaluator", "teamworker", "implementer", "completer-finisher", "specialist"]),
+        secondaries: z.array(z.enum(["plant", "resource-investigator", "co-ordinator", "shaper", "monitor-evaluator", "teamworker", "implementer", "completer-finisher", "specialist"])),
       }).optional(),
-      sdi: z.string().optional(),
+      sdi: z.enum(["blue", "red", "green", "hub"]).optional(),
       bigFive: z.object({}).optional(),
     })]),
   archetype: z.union([z.null(), z.object({
@@ -1472,14 +1472,14 @@ export const agentPersonalityWorkbenchPropsSchema = z.object({
     personality: z.object({
       profession: z.string().optional(),
       role: z.string().optional(),
-      mbti: z.string().optional(),
-      enneagram: z.string().optional(),
-      disc: z.string().optional(),
+      mbti: z.enum(["intj", "intp", "entj", "entp", "infj", "infp", "enfj", "enfp", "istj", "istp", "estj", "estp", "isfj", "isfp", "esfj", "esfp"]).optional(),
+      enneagram: z.enum(["type-1", "type-2", "type-3", "type-4", "type-5", "type-6", "type-7", "type-8", "type-9"]).optional(),
+      disc: z.enum(["dominance", "influence", "steadiness", "conscientiousness-disc"]).optional(),
       belbin: z.object({
-        primary: z.string(),
-        secondaries: z.array(z.string()),
+        primary: z.enum(["plant", "resource-investigator", "co-ordinator", "shaper", "monitor-evaluator", "teamworker", "implementer", "completer-finisher", "specialist"]),
+        secondaries: z.array(z.enum(["plant", "resource-investigator", "co-ordinator", "shaper", "monitor-evaluator", "teamworker", "implementer", "completer-finisher", "specialist"])),
       }).optional(),
-      sdi: z.string().optional(),
+      sdi: z.enum(["blue", "red", "green", "hub"]).optional(),
       bigFive: z.object({}).optional(),
     }).optional(),
     manifest: z.object({
@@ -1531,6 +1531,66 @@ export const agentPersonalityWorkbenchPropsSchema = z.object({
     profession: z.string().optional(),
     role: z.string().optional(),
   }).optional(),
+});
+
+export const summarisationTimelinePropsSchema = z.object({
+  data: z.object({
+    snapshotId: z.string(),
+    caseExecutionId: z.string(),
+    pipelineName: z.string(),
+    timeRange: z.object({
+      from: z.number(),
+      to: z.number(),
+    }),
+    rawEvents: z.array(z.object({
+        id: z.string(),
+        timestamp: z.number(),
+        classification: z.string(),
+        payload: z.record(z.unknown()),
+        lineageRefs: z.array(z.string()),
+      })),
+    summarisedEvents: z.array(z.object({
+        id: z.string(),
+        from: z.number(),
+        to: z.number(),
+        label: z.string(),
+        classification: z.string(),
+        payload: z.record(z.unknown()),
+        sourceRefs: z.array(z.string()),
+        lineageRefs: z.array(z.string()),
+      })),
+    phaseSummaries: z.array(z.object({
+        id: z.string(),
+        from: z.number(),
+        to: z.number(),
+        label: z.string(),
+        classification: z.string(),
+        payload: z.record(z.unknown()),
+        sourceRefs: z.array(z.string()),
+        windowPolicy: z.object({
+          maxCount: z.number().optional(),
+          maxAge: z.number().optional(),
+        }).optional(),
+      })),
+    steps: z.array(z.object({
+        caseId: z.string(),
+        stepName: z.string(),
+        signals: z.array(z.object({
+            type: z.string(),
+            summary: z.string(),
+            confidence: z.number().optional(),
+            keyFacts: z.array(z.string()).optional(),
+          })),
+        from: z.number(),
+        to: z.number(),
+      })),
+    narrative: z.object({
+      explanation: z.string(),
+    }).optional(),
+  }).optional(),
+  narrativeEndpoint: z.string().optional(),
+  classificationColours: z.record(z.string()).optional(),
+  timestampFormat: z.enum(["utc", "local"]).optional(),
 });
 
 export const agencyComponentSchemaMap: ReadonlyMap<string, z.ZodType> = new Map([
@@ -1600,4 +1660,5 @@ export const agencyComponentSchemaMap: ReadonlyMap<string, z.ZodType> = new Map(
   ["agent-manifest-editor", agentManifestEditorPropsSchema] as [string, z.ZodType],
   ["agency-agent-profile-panel", agentProfilePanelPropsSchema] as [string, z.ZodType],
   ["agency-agent-personality-workbench", agentPersonalityWorkbenchPropsSchema] as [string, z.ZodType],
+  ["agency-summarisation-timeline", summarisationTimelinePropsSchema] as [string, z.ZodType],
 ]);

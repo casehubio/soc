@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-agency-timeline",
   "version": "0.2.2",
-  "description": "Pluggable timeline \u2014 vertical, horizontal, compact layouts with strategy-based content",
+  "description": "Pluggable timeline — vertical, horizontal, compact layouts with strategy-based content",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,9 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
     "lit": "^3.2.0"
   },
   "devDependencies": {

@@ -16,6 +16,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@casehubio/mosaic-casehub-diagram": "0.1.0",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-graph-stencil-case": "0.1.0",
+    "@casehubio/mosaic-htn-diagram": "0.1.0",
+    "@casehubio/mosaic-swf-diagram": "0.1.0",
+    "@casehubio/pages-ui-components": "*",
     "lit": "^3.1.0"
   },
   "devDependencies": {

@@ -1,1 +1,1 @@
-export { SplitWorkbench } from './split-workbench.js';
+export * from '@casehubio/pages-ui-components/split-workbench';

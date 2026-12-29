@@ -18,6 +18,7 @@
     "@types/json-schema": "^7.0.15"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",
     "vitest": "^3.0.0"

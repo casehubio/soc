@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-trust-workbench",
   "version": "0.1.0",
-  "description": "Composite trust visibility \u2014 score panel, routing history, feedback display",
+  "description": "Composite trust visibility — score panel, routing history, feedback display",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,15 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-list-pane": "0.2.2",
+    "@casehubio/mosaic-routing-rationale": "0.2.2",
+    "@casehubio/mosaic-trust-feedback-display": "0.2.2",
+    "@casehubio/mosaic-trust-score-panel": "0.2.2",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-table": "*",
+    "@casehubio/pages-ui-components": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {

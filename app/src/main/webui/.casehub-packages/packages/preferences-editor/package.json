@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-preferences-editor",
   "version": "0.1.0",
-  "description": "Preferences editor \u2014 tree-table UI for scope-aware preference management",
+  "description": "Preferences editor — tree-table UI for scope-aware preference management",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,9 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-table": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {

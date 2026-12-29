@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-filter-bar",
   "version": "0.1.0",
-  "description": "CaseHub Pages filter bar \u2014 type chips, entity dropdown, date range",
+  "description": "CaseHub Pages filter bar — type chips, entity dropdown, date range",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -20,9 +20,12 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/pages-ui-tokens": "0.3.0",
     "lit": "^3.0.0"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "jsdom": "^25.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",

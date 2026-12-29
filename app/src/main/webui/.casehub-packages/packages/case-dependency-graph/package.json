@@ -16,6 +16,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@casehubio/graph-core": "*",
+    "@casehubio/graph-renderer": "*",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-data": "*",
     "lit": "^3.1.0"
   },
   "devDependencies": {

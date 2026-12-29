@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-trust-feedback-display",
   "version": "0.2.2",
-  "description": "Post-gate trust score delta \u2014 decision, attestation, trust before/after with compact mode",
+  "description": "Post-gate trust score delta — decision, attestation, trust before/after with compact mode",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
     "lit": "^3.2.1"
   },
   "devDependencies": {

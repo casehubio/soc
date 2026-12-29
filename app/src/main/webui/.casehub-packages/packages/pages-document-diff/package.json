@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-document-diff",
   "version": "0.1.0",
-  "description": "Generic document diff viewer \u2014 LCS diff, word highlights, canvas minimap, scroll sync, split/unified views",
+  "description": "Generic document diff viewer — LCS diff, word highlights, canvas minimap, scroll sync, split/unified views",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -24,10 +24,12 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-primitives": "0.2.3",
     "lit": "^3.3.3",
     "marked": "^15.0.0"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "jsdom": "^26.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",

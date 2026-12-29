@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-sla-breach-policy",
   "version": "0.2.2",
-  "description": "SLA breach escalation tiers \u2014 active tier highlighting, optional live countdown via sla-indicator",
+  "description": "SLA breach escalation tiers — active tier highlighting, optional live countdown via sla-indicator",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,8 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-sla-indicator": "0.2.2",
     "lit": "^3.2.1"
   },
   "devDependencies": {

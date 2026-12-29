@@ -19,6 +19,10 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-agent-avatar-2d": "0.2.0",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-graph-stencil-org": "0.1.0",
+    "@casehubio/mosaic-org-diagram": "0.1.0",
     "lit": "^3.2.1"
   },
   "devDependencies": {

@@ -11,6 +11,8 @@
     "registry": "https://npm.pkg.github.com"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-data": "*",
     "lit": "^3.0.0"
   },
   "devDependencies": {

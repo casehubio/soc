@@ -12,6 +12,18 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@casehubio/mosaic-audit-trail-viewer": "0.2.2",
+    "@casehubio/mosaic-compliance-summary": "0.2.2",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-detail-pane": "0.2.2",
+    "@casehubio/mosaic-evolution-config": "0.1.0",
+    "@casehubio/mosaic-kpi-metric-row": "0.2.2",
+    "@casehubio/mosaic-trust-score-panel": "0.2.2",
+    "@casehubio/pages-component": "*",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-table": "*",
+    "@casehubio/pages-ui-components": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {

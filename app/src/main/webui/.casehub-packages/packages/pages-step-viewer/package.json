@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-step-viewer",
   "version": "0.1.0",
-  "description": "CaseHub step review viewer \u2014 semantic rendering of playbook YAML steps",
+  "description": "CaseHub step review viewer — semantic rendering of playbook YAML steps",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -21,9 +21,12 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-ui-tokens": "^0.3.0",
+    "@casehubio/yaml-core": "0.2.0",
     "lit": "^3.3.3"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",
     "vitest": "^3.2.1"

@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-diagram-core",
   "version": "0.1.0",
-  "description": "Diagram editing infrastructure \u2014 DiagramBaseMixin, toolbar, export, YAML primitives",
+  "description": "Diagram editing infrastructure — DiagramBaseMixin, toolbar, export, YAML primitives",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -19,10 +19,15 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/graph-core": "0.1.0",
+    "@casehubio/graph-renderer": "0.1.0",
+    "@casehubio/pages-diagram-palette": "0.1.0",
+    "@casehubio/pages-property-palette": "0.1.0",
     "lit": "^3.3.3",
     "yaml": "^2.7.0"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "@types/react": "^18.3.0",
     "@xyflow/react": "^12.4.0",
     "jsdom": "^29.1.1",

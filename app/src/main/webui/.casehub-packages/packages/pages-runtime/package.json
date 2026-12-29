@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-runtime",
   "version": "0.2.3",
-  "description": "CaseHub Pages Runtime \u2014 site loading, data pipeline, navigation, cross-filtering",
+  "description": "CaseHub Pages Runtime — site loading, data pipeline, navigation, cross-filtering",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -20,6 +20,14 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-component": "0.2.3",
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/pages-primitives": "0.2.3",
+    "@casehubio/pages-table": "0.2.3",
+    "@casehubio/pages-ui": "0.2.3",
+    "@casehubio/pages-ui-components": "0.2.3",
+    "@casehubio/pages-ui-tokens": "0.3.0",
+    "@casehubio/pages-viz": "0.2.3",
     "js-yaml": "^4.1.0",
     "marked": "^15.0.0"
   },

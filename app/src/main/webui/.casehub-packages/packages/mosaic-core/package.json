@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-core",
   "version": "0.2.2",
-  "description": "Core utilities for CaseHub UI blocks \u2014 theme, dataset helpers, event contracts",
+  "description": "Core utilities for CaseHub UI blocks — theme, dataset helpers, event contracts",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -20,7 +20,8 @@
     "./*": "./dist/*"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsx scripts/generate-personality-vocab.ts && tsc -p tsconfig.build.json",
+    "generate:vocab": "tsx scripts/generate-personality-vocab.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "clean": "rimraf dist"
@@ -29,11 +30,17 @@
     "@open-wc/testing": "^4.0.0",
     "jsdom": "^29.1.1",
     "rimraf": "^6.1.0",
+    "tsx": "^4.19.0",
     "typescript": "~5.8.0",
     "vitest": "^3.0.0"
   },
   "license": "Apache-2.0",
   "dependencies": {
+    "@casehubio/pages-component": "*",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-ui-components": "*",
+    "@casehubio/pages-ui-tokens": "*",
     "lit": "^3.3.3"
   }
 }

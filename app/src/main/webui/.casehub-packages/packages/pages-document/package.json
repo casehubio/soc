@@ -11,10 +11,14 @@
     }
   },
   "dependencies": {
+    "@casehubio/pages-component": "0.2.3",
+    "@casehubio/pages-data": "0.2.3",
+    "@casehubio/pages-schema": "0.1.0",
     "yaml": "^2.7.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@casehubio/pages-tsconfig": "0.0.0",
     "rimraf": "^6.1.0",
     "typescript": "~5.8.0",
     "vitest": "^3.2.1"

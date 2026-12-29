@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/pages-component",
   "version": "0.2.3",
-  "description": "CaseHub Component \u2014 layout primitives, type guards, and renderer",
+  "description": "CaseHub Component — layout primitives, type guards, and renderer",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-pages.git"
@@ -26,6 +26,7 @@
     "clean": "rimraf dist .typecheck"
   },
   "dependencies": {
+    "@casehubio/pages-data": "0.2.3",
     "yaml": "^2.9.0"
   },
   "devDependencies": {

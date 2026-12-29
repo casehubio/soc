@@ -16,6 +16,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@casehubio/mosaic-agency-timeline": "0.2.2",
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/mosaic-execution-monitor": "0.1.0",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-primitives": "*",
+    "@casehubio/pages-ui-components": "*",
     "lit": "^3.1.0"
   },
   "devDependencies": {

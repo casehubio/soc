@@ -1,7 +1,7 @@
 {
   "name": "@casehubio/mosaic-compliance-summary",
   "version": "0.2.2",
-  "description": "Regulation compliance grid \u2014 status badges, evidence links via pages-table",
+  "description": "Regulation compliance grid — status badges, evidence links via pages-table",
   "repository": {
     "type": "git",
     "url": "https://github.com/casehubio/casehub-mosaic.git"
@@ -19,6 +19,9 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
+    "@casehubio/mosaic-core": "0.2.2",
+    "@casehubio/pages-data": "*",
+    "@casehubio/pages-table": "*",
     "lit": "^3.2.1"
   },
   "devDependencies": {
