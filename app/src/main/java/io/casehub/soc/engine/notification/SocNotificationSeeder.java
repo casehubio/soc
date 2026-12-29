@@ -1,13 +1,13 @@
 package io.casehub.soc.engine.notification;
 
-import io.casehub.platform.api.notification.NotificationSeverity;
-import io.casehub.platform.api.subscription.NotificationTarget;
-import io.casehub.platform.api.subscription.NotificationTemplate;
-import io.casehub.platform.api.subscription.SubscriptionInput;
-import io.casehub.platform.api.subscription.SubscriptionQuery;
-import io.casehub.platform.api.subscription.SubscriptionScope;
-import io.casehub.platform.api.subscription.SubscriptionStore;
-import io.casehub.platform.api.subscription.TargetType;
+import io.casehub.qhorus.api.notification.NotificationSeverity;
+import io.casehub.qhorus.api.subscription.NotificationTarget;
+import io.casehub.qhorus.api.subscription.NotificationTemplate;
+import io.casehub.qhorus.api.subscription.SubscriptionInput;
+import io.casehub.qhorus.api.subscription.SubscriptionQuery;
+import io.casehub.qhorus.api.subscription.SubscriptionScope;
+import io.casehub.qhorus.api.subscription.SubscriptionStore;
+import io.casehub.qhorus.api.subscription.TargetType;
 import io.casehub.soc.domain.SocNotificationEvents;
 import io.quarkus.runtime.StartupEvent;
 import jakarta.enterprise.context.ApplicationScoped;
@@ -57,10 +57,10 @@ public class SocNotificationSeeder {
     private void seedTenant(String tenantId) {
         var existingPage = subscriptionStore.find(new SubscriptionQuery(
             SYSTEM_OWNER, tenantId, SubscriptionScope.SYSTEM, true, null, 500));
-        Map<String, io.casehub.platform.api.subscription.Subscription> existingByType =
+        Map<String, io.casehub.qhorus.api.subscription.Subscription> existingByType =
             existingPage.subscriptions().stream()
                 .collect(Collectors.toMap(
-                    io.casehub.platform.api.subscription.Subscription::eventType,
+                    io.casehub.qhorus.api.subscription.Subscription::eventType,
                     s -> s, (a, b) -> a));
 
         var defaults = defaultSubscriptions(tenantId);
@@ -74,7 +74,7 @@ public class SocNotificationSeeder {
                 created++;
             } else if (!templateMatches(existing.template(), input.template())) {
                 subscriptionStore.update(existing.id(), SYSTEM_OWNER, tenantId,
-                    new io.casehub.platform.api.subscription.SubscriptionUpdate(
+                    new io.casehub.qhorus.api.subscription.SubscriptionUpdate(
                         null, null, null, null, null, input.template(), null));
                 updated++;
             }

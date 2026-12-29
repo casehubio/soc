@@ -1,7 +1,7 @@
 package io.casehub.soc.engine.notification;
 
 import io.casehub.platform.api.datasource.DataSourceRegistry;
-import io.casehub.platform.api.subscription.EventTypeRegistry;
+import io.casehub.qhorus.api.subscription.EventTypeRegistry;
 import io.casehub.soc.domain.SocIncidentStatus;
 import io.casehub.soc.domain.SocIncidentStatusChangedEvent;
 import io.casehub.soc.domain.SocNotificationEvents;
@@ -25,7 +25,7 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Consumer;
 
-import static io.casehub.platform.api.subscription.SubscriptionConstants.NOTIFICATION_DATASOURCE_PATH;
+import static io.casehub.qhorus.api.subscription.SubscriptionConstants.NOTIFICATION_DATASOURCE_PATH;
 
 @ApplicationScoped
 public class SocNotificationBridge {

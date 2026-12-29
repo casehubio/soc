@@ -1,7 +1,7 @@
 package io.casehub.soc.engine.notification;
 
-import io.casehub.platform.api.subscription.EventTypeDescriptor;
-import io.casehub.platform.api.subscription.EventTypeRegistry;
+import io.casehub.qhorus.api.subscription.EventTypeDescriptor;
+import io.casehub.qhorus.api.subscription.EventTypeRegistry;
 import io.casehub.soc.domain.SocIncidentStatusChangedEvent;
 import io.casehub.soc.domain.SocNotificationEvents;
 import io.casehub.soc.domain.notification.SocIncidentNotification;

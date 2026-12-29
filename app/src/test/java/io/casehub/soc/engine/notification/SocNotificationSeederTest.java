@@ -1,13 +1,13 @@
 package io.casehub.soc.engine.notification;
 
-import io.casehub.platform.api.notification.NotificationSeverity;
-import io.casehub.platform.api.subscription.Subscription;
-import io.casehub.platform.api.subscription.SubscriptionInput;
-import io.casehub.platform.api.subscription.SubscriptionPage;
-import io.casehub.platform.api.subscription.SubscriptionQuery;
-import io.casehub.platform.api.subscription.SubscriptionScope;
-import io.casehub.platform.api.subscription.SubscriptionStore;
-import io.casehub.platform.api.subscription.SubscriptionUpdate;
+import io.casehub.qhorus.api.notification.NotificationSeverity;
+import io.casehub.qhorus.api.subscription.Subscription;
+import io.casehub.qhorus.api.subscription.SubscriptionInput;
+import io.casehub.qhorus.api.subscription.SubscriptionPage;
+import io.casehub.qhorus.api.subscription.SubscriptionQuery;
+import io.casehub.qhorus.api.subscription.SubscriptionScope;
+import io.casehub.qhorus.api.subscription.SubscriptionStore;
+import io.casehub.qhorus.api.subscription.SubscriptionUpdate;
 import io.casehub.soc.domain.SocNotificationEvents;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -116,7 +116,7 @@ class SocNotificationSeederTest {
 
     private static Subscription mutateTemplate(Subscription s) {
         var t = s.template();
-        var changed = new io.casehub.platform.api.subscription.NotificationTemplate(
+        var changed = new io.casehub.qhorus.api.subscription.NotificationTemplate(
             "CHANGED: " + t.titlePattern(), t.bodyPattern(), t.severity(),
             t.category(), t.actionUrlPattern(), t.entityType(),
             t.entityIdField(), t.actorIdField(), t.replyHint());

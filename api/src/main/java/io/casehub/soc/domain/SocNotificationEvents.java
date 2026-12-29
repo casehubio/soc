@@ -1,7 +1,7 @@
 package io.casehub.soc.domain;
 
-import io.casehub.platform.api.subscription.EventFieldDescriptor;
-import io.casehub.platform.api.subscription.EventTypeDescriptor;
+import io.casehub.qhorus.api.subscription.EventFieldDescriptor;
+import io.casehub.qhorus.api.subscription.EventTypeDescriptor;
 
 import java.util.List;
 

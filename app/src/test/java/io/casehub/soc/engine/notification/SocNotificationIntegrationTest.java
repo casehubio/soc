@@ -1,6 +1,6 @@
 package io.casehub.soc.engine.notification;
 
-import io.casehub.platform.api.subscription.EventTypeRegistry;
+import io.casehub.qhorus.api.subscription.EventTypeRegistry;
 import io.casehub.soc.domain.SocNotificationEvents;
 import io.quarkus.test.junit.QuarkusTest;
 import jakarta.inject.Inject;
